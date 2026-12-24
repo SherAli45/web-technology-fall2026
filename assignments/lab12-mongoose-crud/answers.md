@@ -16,10 +16,12 @@ words. Don't delete or change the question lines.
 
 ## Q1. Why does the connection string live in `.env` and not in `app.js`? What must you do if it was ever pushed to GitHub?
 
-Your answer:- .env keeps secret information safe.
-- If the connection string is pushed to GitHub, change or reset the password/credentials immediately.
+Your answer:
+
+The .env file keeps secret information safe. It is not good to put the connection string in app.js. If it is pushed to GitHub, we must change the password.
 
 ## Q2. The given `GET /books` route had no `await` before `Book.find()`. What did the variable `books` hold instead of the list, and what did the client get?
 
-Your answer:- Book.find() without await gives a pending Mongoose Query/thenable  not the actual list of books.
- The client did not receive the actual books array; the response was not the expected list
+Your answer:
+
+The books variable holds a pending query, not the actual list of books. The client does not get the correct list of books.
