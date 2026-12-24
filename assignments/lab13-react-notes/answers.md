@@ -16,8 +16,12 @@ words. Don't delete or change the question lines.
 
 ## Q1. You clicked Like on one note and only that note's number went up. Why didn't the other notes change too?
 
-Your answer:
+Your answer:- Every Note has its own state.
+Each note keeps its own Like count.
+ Changing one note does not change other notes.
 
 ## Q2. Before your fix in Part C, "Fetching notes..." printed again and again. Why did that happen, and what did adding `[]` change?
 
-Your answer:
+Your answer:- useEffect was running after every render.
+ Updating notes caused another render.
+ Adding [] makes it run only once after the first render.
